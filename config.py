@@ -4,6 +4,8 @@ import yaml
 from pydantic import BaseModel, ValidationError
 
 
+import utils.transport
+import utils.session
 class ClerkConfig(BaseModel):
     clerk_publishable_key: str
     clerk_secret_key: str
